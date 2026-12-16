@@ -1,0 +1,19 @@
+.hello-world {
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.hello-world h1 {
+  margin: 0 0 0.75rem;
+}
+
+.hello-world p {
+  color: var(--text);
+}
+
+.hello-world .eyebrow {
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+}
